@@ -15,6 +15,22 @@ An LSPosed module that adds typing animations, a ghost trail, deletion particles
 - Optional update check against GitHub releases
 - Master on/off switch
 
+## Screenshots
+
+<p align="center"><img src="https://raw.githubusercontent.com/UrboiiJeyem/TypeFx/main/screenshots/banner.jpg" width="100%" alt="TypeFx"></p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/UrboiiJeyem/TypeFx/main/screenshots/home.jpg" width="30%">
+  <img src="https://raw.githubusercontent.com/UrboiiJeyem/TypeFx/main/screenshots/typing.jpg" width="30%">
+  <img src="https://raw.githubusercontent.com/UrboiiJeyem/TypeFx/main/screenshots/trail.jpg" width="30%">
+  <img src="https://raw.githubusercontent.com/UrboiiJeyem/TypeFx/main/screenshots/particles.jpg" width="30%">
+  <img src="https://raw.githubusercontent.com/UrboiiJeyem/TypeFx/main/screenshots/caret.jpg" width="30%">
+  <img src="https://raw.githubusercontent.com/UrboiiJeyem/TypeFx/main/screenshots/apps.jpg" width="30%">
+  <img src="https://raw.githubusercontent.com/UrboiiJeyem/TypeFx/main/screenshots/per-app.jpg" width="30%">
+  <img src="https://raw.githubusercontent.com/UrboiiJeyem/TypeFx/main/screenshots/diagnostics.jpg" width="30%">
+  <img src="https://raw.githubusercontent.com/UrboiiJeyem/TypeFx/main/screenshots/presets.jpg" width="30%">
+</p>
+
 ## Requirements
 - Android 9 or newer
 - Root with LSPosed (a version that supports the modern libxposed API)
